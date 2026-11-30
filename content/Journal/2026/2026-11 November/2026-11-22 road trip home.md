@@ -1,7 +1,7 @@
 ---
 also_on_Dreamwidth: Not yet
 photos_pubished:
-image:
+image: "[[2026-11-22 Skuleberget.jpg]]"
 country:
   - Sweden
 location:

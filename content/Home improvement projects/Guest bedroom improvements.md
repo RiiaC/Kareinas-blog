@@ -1,7 +1,10 @@
 ---
 Published: true
 ---
-# bed curtains 
+# bed improvements 
+# [[2026-11-29 a busy Sunday]]
+We added soundamping panels to the walls next to the lower to make the walls nicer to sleep next to. There ts a board behind the panels top and bottom for air circulation. We need another couple of boards before we can do the upper bunk. 
+![[2026-11-29 wall panels.jpg|500]]
 ## [[2026-11-15 a yummy Sunday|2026-11-16]]
 I helped Keldor in the basement. We manet to mount the wooden rails to the celing over the top bunk, so we can handmg blackout curtains there, too. We also attached a handle to make it easier to climb into the top bunk, and a mounting place for the top bunk reafing light.
 Then I started heming the second set if blackout curtains to hang.

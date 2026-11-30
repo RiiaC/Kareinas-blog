@@ -12,6 +12,7 @@ weight(kg):
 training:
   - Yoga
 projects:
+  - "[[New winter coat]]"
 tags:
 Published: true
 ---
