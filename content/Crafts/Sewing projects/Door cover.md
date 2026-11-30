@@ -7,8 +7,11 @@ materials used:
 Published: true
 ---
 # progress log 
-
-# [[2026-11-28 stupid government decisions]]
+# [[2026-11-30 Now that is interesting|2026-11-30]]
+- Keldor made and installed a metal plate for the door frame, into which the door latch slots
+## [[2026-11-29 a busy Sunday|2025-11-29]] 
+- more sewing progress on attaching the vaugly Star Trek shaped mosqutio netting to the door fabric.
+# [[2026-11-28 stupid government decisions|2026-11-28]]
 - good progress on attaching the vaugly Star Trek shaped mosqutio netting to the door fabric. (I asked, he didn't do those curves with an intentional thought to mimic a Star Trek symbol. If he had, the porportions would likely be a better match, but it is close enough to bring it to mind).
 ## [[2026-11-26 starting another mew project from the list|2026-11-26]]
 I found the plasticy fabric Keldor had brought home this summer for silk painting, and hung it over the wrought iron door, to see it it would be suitable. It is:

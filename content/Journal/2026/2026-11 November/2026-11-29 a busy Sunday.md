@@ -14,6 +14,7 @@ training:
 projects:
   - "[[Door cover]]"
   - "[[Guest bedroom improvements]]"
+  - "[[Minor home improvement projects]]"
 tags:
 Published: true
 ---
