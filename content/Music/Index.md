@@ -2,4 +2,6 @@
 title: Music
 Published: true
 ---
-This folder will contain my notes on songs I have written or learned to play, or would like to.
+> [!info] This folder contains notes on songs I have written or learned to play, or would like to. 
+> So far I have copied over from my old computer only a few of them, but someday...
+

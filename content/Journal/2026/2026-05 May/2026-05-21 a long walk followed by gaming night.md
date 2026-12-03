@@ -16,7 +16,7 @@ projects:
   - "[[Mending and altering]]"
 Published: true
 ---
-I went to bed just after 22:00 last night, and slept till just after 06:00, and lounged in bed nearly 2 hours updating logs and adding new [[Music/Index|music]] folders to my blog structure as Keldor slept, before getting up to do some yoga.
+I went to bed just after 22:00 last night, and slept till just after 06:00, and lounged in bed nearly 2 hours updating logs and adding new [[Music/index|music]] folders to my blog structure as Keldor slept, before getting up to do some yoga.
 
 As I finished my yoga Billy was arriving to continue work on the cottage. This week's project is removing the old layer of render that covers the stone of the main house, which will permit the stone to better breath, and make it last longer. 
 
