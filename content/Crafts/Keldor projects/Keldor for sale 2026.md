@@ -10,6 +10,7 @@ Here is the price list, in Euros, sorted alphabetically by name under each categ
 - [ ] [[Axes#Skäggy|Skäggy]] €200
 - [ ] [[Axes#Torta|Torta]] €600
 # Knives for sale
+- [ ] [[Knives#Adam|Adam]] €100
 - [ ] [[Knives#Arnold|Arnold]] €150 
 - [ ] [[Knives#Bertha|Bertha]] €200
 - [ ] [[Knives#Bethany|Bethany]] €100

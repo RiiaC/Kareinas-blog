@@ -4,6 +4,9 @@ Published: true
 Keldor loves making knives! Here are some of the recent ones. We give each of them names, as that is easier to keep track of than descriptions. The below list is in alphabetical order.
 
 See the [[Keldor for sale 2026]] price list for prices, and to see which ones have sold.
+# Adam
+The first knife keldor finished with his [[Keldor’s maker mark stamp]]
+![[2026-12-06 Adam.jpg]]
 # Arnold
 Kitchen knife, willow burl handel, tooled leather sheath 
 ![[2026-10-20 Arnold.jpg|500]]

@@ -26,4 +26,6 @@ I also started Part 5, but only had time/energy today to finish the part about N
 In other news, Keldor made and installed a metal plate for the door frame, into which the wrought iron door latch slots.
 ![[2026-11-30 latch plate.jpg|300]]
 
+And I made a yummy batch of [[Lentil almond cheese sticks]]
+
 Previous post: [[2026-11-29 a busy Sunday]]
