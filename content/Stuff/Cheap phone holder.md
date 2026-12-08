@@ -1,6 +1,6 @@
 ---
 image: "[[Cheap phone holder]]"
-date acquired: "[[2026-12-07]]"
+date acquired: "[[2026-12-07 much too loud!]]"
 material:
 colour:
 source: https://www.batteriexperten.com/sv/artiklar/haweel-flexibel-mobilhallare-stark-klamma.html
