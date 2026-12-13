@@ -13,6 +13,7 @@ training:
   - Yoga
 projects:
   - "[[Food log app idea]]"
+  - "[[Minor home improvement projects]]"
 tags:
 Published: true
 ---
@@ -22,6 +23,10 @@ When I talked with my sisters this weekend,  Beth mentioned that she took a [wor
 This morning I woke up thinking about Beth's workshop, and wondered if it is time to start converting my foodlog spreadsheet to an app? Therefore, I started a few notes for the [[Food log app idea]]. Who knows when/if I will ever bother, but the project idea is recorded.
 
 While typing, Kali came in and demanded skritches, which is hard  to do while one hands holds the phone, and the other is typing. So I paised to impulse buy a [[Cheap phone holder]] to clamp to the headboard. No idea if it will hold the phone securely enough to type with one hand so the other is free for skritches, but it is worth a try.
+
+Then I painted the new shelf next to stove, over the baking pans shelf.
+
+![[2026-12-07 new shelf.jpg|500]]
 # emergency signal
 The Swedish Civil Defence and Resilience Agency has been advertising for a while now that they would be testing the [SE-Alert warning system](https://www.mcf.se/en/advice-for-individuals/civil-defence-shelters-evacuation-and-warning-systems/public-service-announcement-and-other-varnings/se-alert/) today. This they did. It works, but the sound is so loud that it hurts, so I filled in their feedback form, and under "comments" I wrote:
 

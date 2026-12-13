@@ -2,6 +2,9 @@
 Published: true
 ---
 A place to collect the small projects too small to have a card of their own.
+# [[2026-12-07 much too loud!|2026-12-07]]
+ I painted the new shelf next to stove, over the baking pans shelf. We built it ans spackeled it yesterday. 
+![[2026-12-07 new shelf.jpg|500]]
 # new cabinets for power tools
 ## [[2026-12-01 still no love for global warming|2026-12-01]] 
  - We got the old shelf emptied and taken down, the cabinet top emptied and cleaned, then mounted the [[wooden school lockers]] on top of the cabinet, sorted many power tools into them, getting rid of the old plastic boxes they used to sit in, and put the remaining plastic boxes that are actually custom built for the tools therein on top of the lockers. Then labeled everything (the label maker ran out of paper on the last one).
