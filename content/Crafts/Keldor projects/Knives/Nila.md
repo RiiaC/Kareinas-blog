@@ -1,0 +1,18 @@
+---
+image: "[[2026-12-13 Nila.jpg]]"
+asking_price: €160
+blade:
+  - plain steel
+handle:
+  - purple
+  - mammoth
+  - black_oak
+  - Riksvasa
+  - tree_root
+  - heart
+sheath:
+  - tooled_leather
+Published: true
+---
+Purple mammoth, black oak from Riksvasa, root from some tree (not elm or ash), and a brown/black mammoth heart
+![[2026-12-13 Nila.jpg|500]]

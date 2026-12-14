@@ -1,4 +1,4 @@
-Here is the price list, in Euros, sorted alphabetically by name under each category, of what is currently in the box of things Keldor has made that are for sale. See the list of [[Knives]] for photos and descriptions. (For prices in Swedish kr, add one more zero to the number.)
+Here is the price list, in Euros, sorted alphabetically by name under each category, of what is currently in the box of things Keldor has made that are for sale. See the list of [[Crafts/Keldor projects/Knives/index]] for photos and descriptions. (For prices in Swedish kr, add one more zero to the number.)
 # Axes for sale
 - [ ] [[Axes#Francis|Francis]] €200
 - [ ] [[Axes#Garm|Garm]] €250
@@ -10,25 +10,26 @@ Here is the price list, in Euros, sorted alphabetically by name under each categ
 - [ ] [[Axes#Skäggy|Skäggy]] €200
 - [ ] [[Axes#Torta|Torta]] €600
 # Knives for sale
-- [ ] [[Knives#Adam|Adam]] €100
-- [ ] [[Knives#Arnold|Arnold]] €150 
-- [ ] [[Knives#Bertha|Bertha]] €200
-- [ ] [[Knives#Bethany|Bethany]] €100
-- [ ] [[Knives#Charles|Charles]] €100
-- [ ] [[Knives#Darcie|Darcie]] €110
-- [ ] [[Knives#Fern|Fern]] €400
-- [ ] [[Knives#Fimbul|Fimbul]] €400
-- [ ] [[Knives#Joe|Joe]] €75
-- [ ] [[Knives#Gimli|Gimli]] €300
-- [ ] [[Knives#Ginger|Ginger]] €500
-- [ ] [[Knives#Gunlög|Gunlög]] €600 
-- [ ] [[Knives#Hans|Hans]] €250
-- [ ] [[Knives#Pumpkin|Pumpkin]] €600
-- [ ] [[Knives#Stig-Olof|Stig-Olof]] €75
-- [ ] [[Knives#Takiuki|Takiuki]] €80
-- [ ] [[Knives#Valerie|Valerie]] €500
-- [ ] [[Knives#Wembley|Wembley]]  €350
-- [ ] [[Knives#Wilbur|Wilbur]] €130
+- [ ] [[Adam]] €100
+- [ ] [[Arnold]] €150 
+- [ ] [[Bertha]] €200
+- [ ] [[Bethany]] €100
+- [ ] [[Charles]] €100
+- [ ] [[Darcie]] €110
+- [ ] [[Fern]] €400
+- [ ] [[Fimbul]] €400
+- [ ] [[Joe]] €75
+- [ ] [[Gimli]] €300
+- [ ] [[Ginger]] €500
+- [ ] [[Gunlög]] €600 
+- [ ] [[Hans]] €250
+- [ ] [[Nila]] €160
+- [ ] [[Pumpkin]] €600
+- [ ] [[Stig-Olof]] €75
+- [ ] [[Takiuki]] €80
+- [ ] [[Valerie]] €500
+- [ ] [[Wembley#Wembley|Wembley]]  €350
+- [ ] [[Wilbur#Wilbur|Wilbur]] €130
 # Other
 - [ ] [[Other#Arrow points|Arrow Points]] €10 each
 - [ ] [[Other#small trinkets|Small trinkets]] €35 each

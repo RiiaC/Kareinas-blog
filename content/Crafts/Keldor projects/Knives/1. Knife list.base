@@ -1,0 +1,33 @@
+views:
+  - type: cards
+    name: cards
+    filters:
+      and:
+        - file.path.startsWith("Crafts/Keldor projects/Knives")
+        - file.name != "index"
+        - file.name != "1. Knife list.base"
+    image: note.image
+    imageFit: contain
+    imageAspectRatio: 0.5
+  - type: table
+    name: list
+    filters:
+      and:
+        - file.path.startsWith("Crafts/Keldor projects/Knives")
+        - file.name != "1. Knife list.base"
+        - file.name != "index"
+    order:
+      - asking_price
+      - file.name
+      - image
+      - blade
+      - handle
+      - sheath
+      - makers_mark
+    sort:
+      - property: asking_price
+        direction: ASC
+      - property: file.name
+        direction: ASC
+    columnSize:
+      file.name: 98
