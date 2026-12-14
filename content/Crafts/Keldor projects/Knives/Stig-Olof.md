@@ -10,8 +10,9 @@ handle:
   - birch_bark
 sheath:
   - tooled_leather
-makers_mark:
+makers_mark: false
 Published: true
+available: true
 ---
 > [!info] *Vilka kommer ihåg Bondånger?* 
 > *Den här lilla väldigt enkla kniven heter Stig -Olof.. ( för det var en tjurig jävel)* *Ett enkelt laminerat blad.* *Älghorn, pga. orsaker, ( då fanns man)*, *Trä från huset som var affär, och en hel massa andra saker.*

@@ -12,6 +12,8 @@ sheath:
   - basket_weave
   - feather
 Published: true
+available: true
+makers_mark: false
 ---
 
 Stabalized birch handel, with pewter and birch bark inset. Leather sheath with tooled feather, and basket weave design on belt loop.

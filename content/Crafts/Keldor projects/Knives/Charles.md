@@ -6,6 +6,8 @@ handle:
 sheath: plain_leather
 asking_price: €100
 Published: true
+available: true
+makers_mark: false
 ---
 # Charles
 Basic knife. Handel might be elm?

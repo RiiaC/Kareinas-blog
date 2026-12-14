@@ -15,8 +15,9 @@ sheath:
   - tooled_leather
   - dragon
   - knotwork
-makers_mark:
+makers_mark: false
 Published: true
+available: true
 ---
 # Gunlög
 Pattern welded, with a stainless steel border to a high carbon steel edge.  

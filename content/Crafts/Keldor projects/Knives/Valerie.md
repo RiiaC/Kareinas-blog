@@ -1,5 +1,5 @@
 ---
-image: 2026-11-04 Valerie.jpg
+image: "[[2026-11-04 Valerie.jpg]]"
 asking_price: €500
 blade:
   - pattern_welded
@@ -10,6 +10,8 @@ handle:
   - bronze
 sheath:
 Published: true
+available: true
+makers_mark: false
 ---
 
 Handel: Bronze, Mammoth tusk, and willow root (sälgrot)

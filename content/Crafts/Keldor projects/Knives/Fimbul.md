@@ -11,6 +11,8 @@ handle:
 sheath:
   - none
 Published: true
+available: true
+makers_mark: false
 ---
 # Fimbul
 Pattern welded blade

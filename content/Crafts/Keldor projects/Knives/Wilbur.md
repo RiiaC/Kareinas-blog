@@ -1,5 +1,5 @@
 ---
-image: 2026-10-20 Wilbur.jpg
+image: "[[2026-10-20 Wilbur.jpg]]"
 asking_price: €130
 blade:
   - plain steel
@@ -13,6 +13,8 @@ sheath:
   - black
   - button
 Published: true
+available: true
+makers_mark: false
 ---
 # Wilbur
 Moose antler handel carved with an animal head

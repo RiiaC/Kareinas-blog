@@ -10,6 +10,7 @@ sheath:
   - none
 makers_mark: true
 Published: true
+available: true
 ---
 Handle started [[2026-12-13 good timing|2026-12-13]]
 

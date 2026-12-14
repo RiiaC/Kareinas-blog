@@ -6,9 +6,12 @@ handle:
   - mosaic_rivits
   - plain_rivits
 sheath:
-makers_mark:
+makers_mark: false
 asking_price: €110
 Published: true
+available: true
+style:
+  - 14th century
 ---
  
 Simple medieval knife, moose antler handel, mosaic and plain rivits

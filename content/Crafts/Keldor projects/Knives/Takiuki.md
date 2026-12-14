@@ -1,5 +1,5 @@
 ---
-image: 2026-10-20 Takiuki.jpg
+image: "[[2026-10-20 Takiuki.jpg]]"
 asking_price: €80
 blade:
   - laminate
@@ -9,6 +9,8 @@ handle:
 sheath:
   - plain_leather
 Published: true
+available: true
+makers_mark: false
 ---
 
 *Laminate blad handtaget rottad, stabiliserad björk, med mosaic pin*

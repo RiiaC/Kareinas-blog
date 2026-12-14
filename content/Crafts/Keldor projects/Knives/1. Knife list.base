@@ -1,33 +1,88 @@
 views:
   - type: cards
-    name: cards
+    name: All knives (cards)
     filters:
       and:
         - file.path.startsWith("Crafts/Keldor projects/Knives")
         - file.name != "index"
         - file.name != "1. Knife list.base"
+    order:
+      - file.name
+      - asking_price
     image: note.image
     imageFit: contain
     imageAspectRatio: 0.5
   - type: table
-    name: list
+    name: Full list
     filters:
       and:
         - file.path.startsWith("Crafts/Keldor projects/Knives")
         - file.name != "1. Knife list.base"
         - file.name != "index"
     order:
+      - available
       - asking_price
       - file.name
+      - style
       - image
       - blade
       - handle
       - sheath
       - makers_mark
     sort:
-      - property: asking_price
-        direction: ASC
       - property: file.name
+        direction: ASC
+      - property: asking_price
         direction: ASC
     columnSize:
       file.name: 98
+  - type: cards
+    name: Pattern welded
+    filters:
+      and:
+        - blade.contains("pattern_welded")
+    image: note.image
+  - type: cards
+    name: Copper
+    filters:
+      or:
+        - blade.containsAny("CuMai-pattern_welded", "Cu-Mai ")
+    order:
+      - file.name
+      - asking_price
+    image: note.image
+  - type: cards
+    name: Mammoth
+    filters:
+      and:
+        - handle.contains("mammoth")
+    order:
+      - file.name
+      - asking_price
+    image: note.image
+  - type: table
+    name: Only available list
+    filters:
+      and:
+        - file.path.startsWith("Crafts/Keldor projects/Knives")
+        - available == true
+    order:
+      - asking_price
+      - file.name
+      - blade
+      - handle
+      - image
+      - makers_mark
+      - sheath
+      - available
+  - type: cards
+    name: Only available cards
+    filters:
+      and:
+        - file.path.startsWith("Crafts/Keldor projects/Knives")
+        - file.name != "index"
+        - file.name != "1. Knife list.base"
+    order:
+      - file.name
+      - asking_price
+    image: note.image

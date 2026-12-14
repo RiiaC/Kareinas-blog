@@ -9,6 +9,10 @@ handle:
 sheath:
   - plain_leather
 Published: true
+available: true
+makers_mark: false
+style:
+  - bauernwehr
 ---
 # Hans
 41.5 cm blade, 56 cm total

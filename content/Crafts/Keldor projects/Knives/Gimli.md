@@ -13,6 +13,8 @@ sheath:
   - tooled_leather
   - axe-weilding_bunny_mug
 Published: true
+available: true
+makers_mark: false
 ---
 # Gimli
 Pattern welded blade; Handle of whale bone, pewter, stabilised mammoth, stabilised birch, and moose antler handel, leather sheath with axe wielding bunny in a mug

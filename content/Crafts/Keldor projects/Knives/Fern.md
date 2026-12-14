@@ -11,9 +11,10 @@ handle:
 sheath:
   - tooled_leather
   - brass
-makers_mark:
+makers_mark: false
 asking_price: €400
 Published: true
+available: true
 ---
 # Fern
 Copper pattern welded blade, burl, ebony, bone, and birch bark handel and tooled leather and brass sheath
