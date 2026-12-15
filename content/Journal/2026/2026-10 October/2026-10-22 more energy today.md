@@ -6,6 +6,7 @@ country:
   - Sweden
 location:
   - Lövånger
+  - Umeå
 high_temp(°C): 8
 low_temp(°C): 7
 weight(kg): 55.6 55.6

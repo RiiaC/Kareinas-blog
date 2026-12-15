@@ -6,6 +6,7 @@ country:
   - Sweden
 location:
   - Lövånger
+  - Skellefteå
 high_temp(°C):
 low_temp(°C):
 weight(kg):

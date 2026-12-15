@@ -54,8 +54,9 @@ views:
   - type: cards
     name: Mammoth
     filters:
-      and:
-        - handle.contains("mammoth")
+      or:
+        - handle.contains("mammoth_tusk")
+        - handle.contains("mammoth_bone")
     order:
       - file.name
       - asking_price

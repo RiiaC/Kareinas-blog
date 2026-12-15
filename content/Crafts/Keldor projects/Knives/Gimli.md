@@ -6,9 +6,9 @@ blade:
 handle:
   - whale_bone
   - pewter
-  - mammoth
   - birch_bark
   - moose_antler
+  - mammoth_tusk
 sheath:
   - tooled_leather
   - axe-weilding_bunny_mug

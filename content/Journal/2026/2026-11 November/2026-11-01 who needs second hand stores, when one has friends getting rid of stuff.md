@@ -6,6 +6,8 @@ country:
   - Sweden
 location:
   - Lövånger
+  - Skelleftehamn
+  - Umeå
 high_temp(°C):
 low_temp(°C):
 weight(kg):

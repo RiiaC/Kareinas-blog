@@ -6,6 +6,7 @@ country:
   - Sweden
 location:
   - Lövånger
+  - Umeå
 high_temp(°C):
 low_temp(°C):
 weight(kg):
@@ -21,8 +22,8 @@ A full on busy day at work. When I got back to my office after a two hour meetin
 
 We had a good conversation, and Ellen and I will be talking after the new year about her peat data databases and ways to share them.
 
-I spent the evening listening to an audio book and sewing. Keldor stayed after work to use his new stamp on some knife blades he had done before, and, since he was there, he had to make a quick copper pattern welded blade.
+I spent the evening listening to an audio book and sewing. Keldor stayed after work to use his new stamp on some knife blades he had done before, and, since he was there, he had to make a quick copper pattern welded blade ([[Lilith]]).
 
 ![[2026-12-03 stamped.jpg|500]]
 
-Previous post: [[2026-12-02]]
+Previous post: [[2026-12-02 early birthday prezzies]]

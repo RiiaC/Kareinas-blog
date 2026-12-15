@@ -7,7 +7,7 @@ handle:
   - Tasmanian_blackwood
   - pewter
   - ebony
-  - bone
+  - mammoth_tusk
 sheath:
   - plain_leather
 makers_mark: false

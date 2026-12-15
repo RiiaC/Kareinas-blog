@@ -6,11 +6,11 @@ blade:
   - stainless_steel_border
   - high_carbon_edge
 handle:
-  - mammoth
   - red_ebony
   - pine_burl
   - Tasmanian_blackwood
   - pewter
+  - mammoth_tusk
 sheath:
   - tooled_leather
   - dragon

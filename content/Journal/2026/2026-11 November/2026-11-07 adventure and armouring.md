@@ -6,6 +6,8 @@ country:
   - Sweden
 location:
   - Lövånger
+  - Vebomark
+  - Skelleftehamn
 high_temp(°C):
 low_temp(°C):
 weight(kg):

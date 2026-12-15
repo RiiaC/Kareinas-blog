@@ -5,9 +5,9 @@ blade:
   - pattern_welded
   - Cu-Mai 
 handle:
-  - mammoth
   - willow_root
   - bronze
+  - mammoth_tusk
 sheath:
 Published: true
 available: true

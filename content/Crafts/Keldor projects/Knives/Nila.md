@@ -5,11 +5,11 @@ blade:
   - plain steel
 handle:
   - purple
-  - mammoth
   - black_oak
   - Riksvasa
   - tree_root
   - heart
+  - mammoth_tusk
 sheath:
   - tooled_leather
 Published: true
