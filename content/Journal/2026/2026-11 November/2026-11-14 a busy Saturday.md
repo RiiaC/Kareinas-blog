@@ -11,6 +11,7 @@ low_temp(°C):
 weight(kg):
 training:
   - Yoga
+  - shovel_snow
 projects:
   - "[[Entry area]]"
 tags:

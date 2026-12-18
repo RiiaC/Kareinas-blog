@@ -11,6 +11,8 @@ low_temp(°C):
 weight(kg):
 training:
   - Yoga
+  - Acroyoga
+  - shovel_snow
 projects:
   - "[[Marble counter top]]"
 tags:

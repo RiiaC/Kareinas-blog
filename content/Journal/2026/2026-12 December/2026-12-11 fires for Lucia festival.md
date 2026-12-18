@@ -12,6 +12,7 @@ low_temp(°C):
 weight(kg):
 training:
   - Yoga
+  - Spark
 projects:
   - "[[New winter coat]]"
   - "[[Create an attic bedroom]]"
