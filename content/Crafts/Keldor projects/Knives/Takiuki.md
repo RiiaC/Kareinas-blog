@@ -9,9 +9,10 @@ handle:
 sheath:
   - plain_leather
 Published: true
-available: true
+available: false
 makers_mark: false
 ---
+- Sold [[2026-12-21 a better handel for a door]]
 
 *Laminate blad handtaget rottad, stabiliserad björk, med mosaic pin*
 ![[2026-10-20 Takiuki.jpg|500]]

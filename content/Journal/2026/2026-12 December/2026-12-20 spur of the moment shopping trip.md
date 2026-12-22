@@ -45,7 +45,11 @@ A wooden box containing two ceramic mugs (40 sek)
 
 ![[2026-12-20 mug box.jpg|500]]
 
-And, my personal favourite, a cute ceramic bowl in a medieval looking style 
+A old style barometer (50 sek)
+
+![[2026-12-20 baramoter.jpg|500]]
+
+And, my personal favourite, a cute ceramic bowl in a medieval looking style (40 sek)
 
 ![[2026-12-20 bowl.jpg|500]]
 
