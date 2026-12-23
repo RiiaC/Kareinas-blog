@@ -13,6 +13,8 @@ Above the drawers the bed would be centred in the space, with bookshelves on thr
 
 The opening to the bed area could be framed by decorative wood carved like knotwork dragons or something, covering the sides of the bookshelves, and curtains (dark blue, of course) could hang down and soften the full effect. It will be interesting to see how near to this vision the project comes.
 ##  more details for the vision
+### aquarium nook
+- on [[2026-12-22 finally ready for the sleeves]] Kekdor measured and decided that we could fit an aquarium in the gap between the space where we will have a closet and the built in drawers, in front of the plumbing ventilation pipes. To keep it possible to acces the pupes if needed, the side wall where the drawers will be can be removable,  and just latched into place.
 ### on [[2026-07-05 leaving Ren fair and adventures|2026-07-05]] 
 - -I woke up thinking of the attic bedroom, and suddenly thought that perhaps instead of decorating the asbestos pipe to be a fake chimney for an electric "fireplace", perhaps we can seal it in wetroom wallpaper, paint it, and wrap it in very thick roap to be a cat climbing and scratching post.
 - then we could build a pretty arch bridge between the various beams for them to have the run of up. We could then hang pretty things under the arch bridges that are still high enough to be out of the way.

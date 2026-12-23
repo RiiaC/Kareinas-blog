@@ -1,41 +1,30 @@
 views:
   - type: cards
-    name: All knives (cards)
+    name: Till Salu (bild)
     filters:
       and:
         - file.path.startsWith("Crafts/Keldor projects/Knives")
         - file.name != "index"
         - file.name != "1. Knife list.base"
+        - and:
+            - available == true
     order:
       - file.name
       - asking_price
     image: note.image
-    imageFit: contain
-    imageAspectRatio: 0.5
-  - type: table
-    name: Full list
+  - type: cards
+    name: Alla (bild)
     filters:
       and:
         - file.path.startsWith("Crafts/Keldor projects/Knives")
-        - file.name != "1. Knife list.base"
         - file.name != "index"
+        - file.name != "1. Knife list.base"
     order:
-      - available
-      - asking_price
       - file.name
-      - style
-      - image
-      - blade
-      - handle
-      - sheath
-      - makers_mark
-    sort:
-      - property: file.name
-        direction: ASC
-      - property: asking_price
-        direction: ASC
-    columnSize:
-      file.name: 98
+      - asking_price
+      - available
+    image: note.image
+    imageAspectRatio: 1
   - type: cards
     name: Pattern welded
     filters:
@@ -62,7 +51,7 @@ views:
       - asking_price
     image: note.image
   - type: table
-    name: Only available list
+    name: Till salu (lista)
     filters:
       and:
         - file.path.startsWith("Crafts/Keldor projects/Knives")
@@ -76,14 +65,30 @@ views:
       - makers_mark
       - sheath
       - available
-  - type: cards
-    name: Only available cards
+    columnSize:
+      file.name: 98
+      note.blade: 183
+  - type: table
+    name: Alla (lista)
     filters:
       and:
         - file.path.startsWith("Crafts/Keldor projects/Knives")
-        - file.name != "index"
         - file.name != "1. Knife list.base"
+        - file.name != "index"
     order:
-      - file.name
+      - available
       - asking_price
-    image: note.image
+      - file.name
+      - style
+      - image
+      - blade
+      - handle
+      - sheath
+      - makers_mark
+    sort:
+      - property: file.name
+        direction: ASC
+      - property: asking_price
+        direction: ASC
+    columnSize:
+      file.name: 98

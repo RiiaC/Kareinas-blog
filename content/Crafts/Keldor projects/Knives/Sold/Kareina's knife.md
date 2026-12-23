@@ -12,7 +12,6 @@ sheath:
   - plain_leather
 makers_mark: false
 Published: true
-available: false
 ---
 Kife Keldor made as a gift for Kareina, in 2024.
 

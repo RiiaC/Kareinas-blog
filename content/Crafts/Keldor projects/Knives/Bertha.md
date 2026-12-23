@@ -1,10 +1,10 @@
 ---
 image: "[[2026-10-20 Bertha.jpg]]"
+asking_price: €200
 blade: plain steel
 handle: black_oak
 sheath: none
 makers_mark: false
-asking_price: €200
 Published: true
 available: true
 style:
