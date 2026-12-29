@@ -14,7 +14,7 @@ training:
 projects:
   - "[[New winter coat]]"
   - "[[Mending and altering]]"
-  - "[[Create an attic bedroom]]"
+  - "[[Attic bedroom]]"
 tags:
 Published: true
 ---

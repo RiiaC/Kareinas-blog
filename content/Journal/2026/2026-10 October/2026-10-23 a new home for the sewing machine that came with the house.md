@@ -13,13 +13,13 @@ training:
   - Yoga
 projects:
   - "[[New winter coat]]"
-  - "[[Create an attic bedroom]]"
+  - "[[Attic bedroom]]"
 tags:
 Published: true
 ---
 A productive work day, with side quests waling up after a year and reactivating, and some progress on current projects. 
 
-After work Keldor bought more supplies for the [[Create an attic bedroom]] project, and I kept him company on the phone as I worked on my [[New winter coat]].
+After work Keldor bought more supplies for the [[Attic bedroom]] project, and I kept him company on the phone as I worked on my [[New winter coat]].
 
 Then I helped him carry the new batch of plywood and the paint, spackel, and screws to the attic. Rhen we had time for a game of Qwirkle (he won) and to feed him dinner before Alfr dropped by.
 

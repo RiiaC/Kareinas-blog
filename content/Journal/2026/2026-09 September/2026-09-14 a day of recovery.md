@@ -27,7 +27,7 @@ In the evening I saw  saw a video of some parent making scary Halloween cookies,
 
 ![[2026-09-14 broccli cookies.jpg|500]]
 
-This evening Keldor suggested we use an Ebeco foil kit to put in floor heat in the entry way of the house, in conjunction with taking away the doors to the attic in conjunction with [[Create an attic bedroom]]. I hadn't heard of them before, but it sounds like a good idea.
+This evening Keldor suggested we use an Ebeco foil kit to put in floor heat in the entry way of the house, in conjunction with taking away the doors to the attic in conjunction with [[Attic bedroom]]. I hadn't heard of them before, but it sounds like a good idea.
 
 
 Previous post: [[2026-09-13 election day]]

@@ -15,7 +15,7 @@ training:
   - Acroyoga
 projects:
   - "[[Deck, door, ramp, and hot tub]]"
-  - "[[Create an attic bedroom]]"
+  - "[[Attic bedroom]]"
 tags:
 Published: true
 ---

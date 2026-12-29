@@ -12,7 +12,7 @@ weight(kg):
 training:
   - Yoga
 projects:
-  - "[[Create an attic bedroom]]"
+  - "[[Attic bedroom]]"
   - "[[New winter coat]]"
   - "[[Car decorations]]"
 tags:

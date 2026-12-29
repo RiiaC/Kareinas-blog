@@ -13,11 +13,11 @@ training:
   - Yoga
 projects:
   - "[[Create extra bathrooms]]"
-  - "[[Create an attic bedroom]]"
+  - "[[Attic bedroom]]"
 tags:
 Published: true
 ---
-We spent much of the day in the attic working. Much more insulation is up in the [[Create an attic bedroom|attic bedroom]] and I made progress with adding knot work decorations for the [[Create extra bathrooms|attic loo]]
+We spent much of the day in the attic working. Much more insulation is up in the [[Attic bedroom|attic bedroom]] and I made progress with adding knot work decorations for the [[Create extra bathrooms|attic loo]]
 
 
 - [ ] Add photos

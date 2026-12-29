@@ -14,7 +14,7 @@ training:
   - Yoga
   - Walk
 projects:
-  - "[[Create an attic bedroom]]"
+  - "[[Attic bedroom]]"
 tags:
 Published: true
 ---

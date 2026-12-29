@@ -15,7 +15,7 @@ training:
   - Spark
 projects:
   - "[[New winter coat]]"
-  - "[[Create an attic bedroom]]"
+  - "[[Attic bedroom]]"
   - "[[Create extra bathrooms]]"
 tags:
 Published: true

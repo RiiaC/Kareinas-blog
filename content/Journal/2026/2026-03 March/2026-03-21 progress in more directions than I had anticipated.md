@@ -13,13 +13,13 @@ training:
   - Yoga
 projects:
   - "[[Create extra bathrooms]]"
-  - "[[Create an attic bedroom]]"
+  - "[[Attic bedroom]]"
   - "[[2026 Keldor copper trim kaftan]]"
   - "[[Charlemange's camera holder]]"
 tags:
 Published: true
 ---
-I knew that Keldor was keen to work on house projects this weekend, but I hadn't realised he was thinking of the not only [[Create an attic bedroom]], but even the downstairs part of [[Create extra bathrooms]] as well as the attic part, 
+I knew that Keldor was keen to work on house projects this weekend, but I hadn't realised he was thinking of the not only [[Attic bedroom]], but even the downstairs part of [[Create extra bathrooms]] as well as the attic part, 
 
 I started my morning with a 25 min pilates session, by which time Keldor was awake, so we played Qwirkle over breakfast then went to the attic, where he resumed putting up insulation in what will be the bedroom,  and I began painting the next set of decorative knotwork on the walls.
 

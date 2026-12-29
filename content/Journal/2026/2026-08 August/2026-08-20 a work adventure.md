@@ -16,7 +16,7 @@ training:
   - Yoga
 projects:
   - "[[New winter coat]]"
-  - "[[Create an attic bedroom]]"
+  - "[[Attic bedroom]]"
 tags:
 Published: true
 ---

@@ -20,7 +20,7 @@ Published: true
 # early morning and packing up
 Woke just before 07:00 and moved my car from the parking area to behind the stage, so that it will be easy yo put things in it now an then as we get ready to leave, without disrupting the market, which is still on today, until 14:00. We have no further scheduled obligations for the event, and the prediction is for rain around lunch, so we would like to have the tent down before it gets wet again.
 
-Then tried going back to sleep, but suddenly had a vision [[Create an attic bedroom#2026-07-05 final day Storuman Renaissance Fair inspiration thoughts|of things we could do with the attic bedroom]], so I took the time to write them down, and jot a few notes about this weekend, finally getting up around 08:30, by which time Dis and her kids already had their tent down and their cat mostly loaded.
+Then tried going back to sleep, but suddenly had a vision [[Attic bedroom#2026-07-05 final day Storuman Renaissance Fair inspiration thoughts|of things we could do with the attic bedroom]], so I took the time to write them down, and jot a few notes about this weekend, finally getting up around 08:30, by which time Dis and her kids already had their tent down and their cat mostly loaded.
 
 It was a sunny and beautiful morning, so I took the time to eat breakfast before gradually packing up stuff and moving it to the car, and chatting to the others in between.  
 

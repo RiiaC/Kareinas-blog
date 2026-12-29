@@ -28,7 +28,7 @@ It worked. Since they do inspections, which mean looking under cars, they have a
 
 Luckily, and not particularly surprisingly, given that the csr has just been fixed, it passed inspection.
 
-Around that time I talked to Keldor, who had had such an effective work morning that they had already finished the day's job.  He has been commuting in his work car, so it makes sense that I drive in to get him, so he can leave the work car at work. Besides, we needed to buy more insulation for the [[Create an attic bedroom]] project. 
+Around that time I talked to Keldor, who had had such an effective work morning that they had already finished the day's job.  He has been commuting in his work car, so it makes sense that I drive in to get him, so he can leave the work car at work. Besides, we needed to buy more insulation for the [[Attic bedroom]] project. 
 
 So, rather that going home and working, I drove in to town and we bought the insulation, then we went to several second hand stores, finding a variety of useful objects, though not a suitable cabinet for the upstairs loo, which we had hoped to find. 
 The day's acquisitions included:

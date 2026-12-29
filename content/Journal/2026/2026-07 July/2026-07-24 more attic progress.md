@@ -12,7 +12,7 @@ weight(kg):
 training:
   - Yoga
 projects:
-  - "[[Create an attic bedroom]]"
+  - "[[Attic bedroom]]"
   - "[[Gilbert's Gambeson]]"
 tags:
 Published: true

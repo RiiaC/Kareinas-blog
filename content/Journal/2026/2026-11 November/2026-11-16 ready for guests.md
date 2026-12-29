@@ -12,11 +12,11 @@ weight(kg):
 training:
   - Yoga
 projects:
-  - "[[Create an attic bedroom]]"
+  - "[[Attic bedroom]]"
 tags:
 Published: true
 ---
-Woke thinking of [[Create an attic bedroom#on 2026-11-16|the bed nook]] and how I can still have the nice big clothes hanging rack mounted on the center of the room, so I did a quick sketch. Then I got up, worked 8.5 hours. 
+Woke thinking of [[Attic bedroom#on 2026-11-16|the bed nook]] and how I can still have the nice big clothes hanging rack mounted on the center of the room, so I did a quick sketch. Then I got up, worked 8.5 hours. 
 
 Keldor slept in (a smart thing to do when home from work for a sick day), and sometime after he got up he did some adjustments to the fit of the wrought iron door to make it not pop open on its own the second it is unlatched. Then he disappeared for a while
 

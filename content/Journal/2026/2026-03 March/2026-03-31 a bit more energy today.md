@@ -20,7 +20,7 @@ It was a much better energy level day. Worked a full day, and a little extra so 
 
 Keldor stayed late to add a water proofing liquid to the tent fabric, which is part of how I managed to make up the missing work hours. He had just finished when I put down the computer and called him.
 
-After he got home,  we started cutting the first two bits of trim for the [[Create an attic bedroom|attic bathroom loo floor]]  then it was time for Reengarda officer meeting. Still no decision on if/where we will move  storage, but before the next meeting we need to go to the existing storage and measure it.
+After he got home,  we started cutting the first two bits of trim for the [[Attic bedroom|attic bathroom loo floor]]  then it was time for Reengarda officer meeting. Still no decision on if/where we will move  storage, but before the next meeting we need to go to the existing storage and measure it.
 
 During the meeting, and after, I sewed the first half of the container for [[Charlemange's camera holder]]. Keldor fell asleep on the couch, so I stayed up later than I should have working on it, but the first half is done.
 

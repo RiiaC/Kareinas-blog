@@ -25,7 +25,7 @@ After he lowered his skin temperature sufficiently i fetched him the burn ointme
 
 There is no visible sign of damage, which is good, but he isn't interested in using that hand for projects today, either.
 
-This is a shame, as we had planned to work in the attic on the insulation project to [[Create an attic bedroom]].
+This is a shame, as we had planned to work in the attic on the insulation project to [[Attic bedroom]].
 
 So, instead, I took the pieces of the [[2025 purple-blue silk bliaut short tunic]] and spread them out to figure out which pieces go where, and which one still need modifications to solve the problem with cutting it wrong. 
 

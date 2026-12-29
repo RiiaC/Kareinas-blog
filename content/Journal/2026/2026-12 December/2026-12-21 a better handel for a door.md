@@ -13,7 +13,7 @@ training:
   - shovel_snow
   - Yoga
 projects:
-  - "[[Create an attic bedroom]]"
+  - "[[Attic bedroom]]"
   - "[[New winter coat]]"
   - "[[Door cover]]"
 tags:

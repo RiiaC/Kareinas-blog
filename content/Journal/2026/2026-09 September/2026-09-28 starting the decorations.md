@@ -13,7 +13,7 @@ training:
   - Yoga
 projects:
   - "[[Indoor event snack box]]"
-  - "[[Create an attic bedroom]]"
+  - "[[Attic bedroom]]"
 tags:
 Published: true
 ---

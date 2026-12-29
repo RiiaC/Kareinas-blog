@@ -14,7 +14,7 @@ training:
   - Manual_labour
 projects:
   - "[[Paving stones for the parking area, etc.]]"
-  - "[[Create an attic bedroom]]"
+  - "[[Attic bedroom]]"
   - "[[Gilbert Embroidery]]"
 tags:
 Published: true

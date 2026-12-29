@@ -15,7 +15,7 @@ training:
   - Pliaties 
 projects:
   - "[[New winter coat]]"
-  - "[[Create an attic bedroom]]"
+  - "[[Attic bedroom]]"
 tags:
 Published: true
 ---
@@ -30,7 +30,7 @@ I then had just enough time to do my pliaties before joining the zoom session wi
 
 The call was good, and short, as Beth never showed up at all, and we already knew Amber wouldn't make it, so it was just Kirsty in Australia and I, and she needed to leave to pick up her son at work at 17:09, so I went back to bed a bit after 07:00, and slept till nearly 10:00.
 
-As we were eating breakfast the housekeeper arrived, so Keldor went upstairs to work on the [[Create an attic bedroom]], and I went outside to do the things that should be done before winter,  including taking in the hoses, moving furniture,and taking out the bushes on each side of the garage door, in preparation for the [[Deck, door, ramp, and hot tub]] project we want to do in the spring.
+As we were eating breakfast the housekeeper arrived, so Keldor went upstairs to work on the [[Attic bedroom]], and I went outside to do the things that should be done before winter,  including taking in the hoses, moving furniture,and taking out the bushes on each side of the garage door, in preparation for the [[Deck, door, ramp, and hot tub]] project we want to do in the spring.
 
 I also baked a fruit crumble and, after Keldor was done upstairs  (he finished putting in the second layer of plywood in the closet and hallway leading to the cold half of the hallway), I went up and cleaned up the accumulated sawdust from his last few days of sawing things, so now the floor is less slippery, so I will be able to spackel the walls the week, and test Alfr's good sander on the walls that have already been spackeled and have dried.
 

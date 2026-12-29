@@ -13,7 +13,7 @@ training:
   - Yoga
 projects:
   - "[[Gilbert's Gambeson]]"
-  - "[[Create an attic bedroom]]"
+  - "[[Attic bedroom]]"
 tags:
 Published: true
 ---

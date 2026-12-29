@@ -13,7 +13,7 @@ training:
   - Yoga
 projects:
   - "[[Door cover]]"
-  - "[[Create an attic bedroom]]"
+  - "[[Attic bedroom]]"
 tags:
 Published: true
 ---

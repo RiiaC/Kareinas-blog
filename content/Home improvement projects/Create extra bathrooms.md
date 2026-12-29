@@ -117,7 +117,7 @@ The plumbers put in the toilet and sink in the cellar!!!!
 Simon did  *regelverken* and took up the old floor. He will come back after the plumbing and electricity are in place.
 ![[2026-01-26 regelverk.png|500]]
 # The plan:
-The work to start week four of 2026, with [Robertsfors byggkonsult ](https://www.robertsforsbyggkonsult.se/) doing all of the prep work to make the room ready, and [BVS Rör](https://www.bvsror.se/) doing all the plumbing and installation of toilets and sinks. therefore, [2026-01-18](obsidian://open?vault=Kareinas-blog&file=content%2FJournal%2F2026%2F2026%20January%2F2026-01-18%20%C3%A5rsm%C3%B6te) we got the tools we had upstairs for the [[Create an attic bedroom]] project in progress put away, and removed the last of the things that were stored near where the new attic loo will be.
+The work to start week four of 2026, with [Robertsfors byggkonsult ](https://www.robertsforsbyggkonsult.se/) doing all of the prep work to make the room ready, and [BVS Rör](https://www.bvsror.se/) doing all the plumbing and installation of toilets and sinks. therefore, [2026-01-18](obsidian://open?vault=Kareinas-blog&file=content%2FJournal%2F2026%2F2026%20January%2F2026-01-18%20%C3%A5rsm%C3%B6te) we got the tools we had upstairs for the [[Attic bedroom]] project in progress put away, and removed the last of the things that were stored near where the new attic loo will be.
 # Measurements attic loo
 Floor 
 1.556 m along far wall

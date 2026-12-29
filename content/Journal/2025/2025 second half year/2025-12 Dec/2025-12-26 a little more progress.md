@@ -16,12 +16,12 @@ training:
   - Yoga
 projects:
   - "[[2025 purple-blue silk bliaut short tunic]]"
-  - "[[Create an attic bedroom]]"
+  - "[[Attic bedroom]]"
 Published: true
 ---
 Slept in, did a morning pilates session while Keldor did a kettle ball workout. 
 
-After breakfast and a game of Qwirkle we resumed work on the [[Create an attic bedroom]] project, and made some good progress.  
+After breakfast and a game of Qwirkle we resumed work on the [[Attic bedroom]] project, and made some good progress.  
 
 ![[2025-12-26 tarpaper and insulation.jpg]]
 

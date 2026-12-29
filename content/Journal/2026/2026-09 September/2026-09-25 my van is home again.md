@@ -15,7 +15,7 @@ training:
   - Yoga
 projects:
   - "[[New winter coat]]"
-  - "[[Create an attic bedroom]]"
+  - "[[Attic bedroom]]"
 tags:
 Published: true
 ---
@@ -25,7 +25,7 @@ They had tried to find an affordable used part with which to fix the power steer
 
 So, as soon as the meeting was over, I took the very next back as far as Ånäset, and picked up the car, then went home and took a much needed nap.
 
-I woke up just on time to keep Keldor company as he ran errands after work, buying more materials to continue work on [[Create an attic bedroom|the room in the attic]]. As we chatted I accomplished many important tasks around the house, the most important of which was tossing all of the oldcat liter, washing the litterbox, cleaning under and behind it, and refilling it with all new fresh litter.
+I woke up just on time to keep Keldor company as he ran errands after work, buying more materials to continue work on [[Attic bedroom|the room in the attic]]. As we chatted I accomplished many important tasks around the house, the most important of which was tossing all of the oldcat liter, washing the litterbox, cleaning under and behind it, and refilling it with all new fresh litter.
 
 After he got home I helped him carry all the plywood upstairs, and then, after eating, I started sanding the new door frame, and, once it had been reduced enough,  chisseled the space the latch plate sits in enough deeper that it fits again, as Keldor worked on more covering insulation with plywood. 
 

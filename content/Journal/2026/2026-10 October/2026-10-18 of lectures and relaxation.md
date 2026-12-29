@@ -25,7 +25,7 @@ Then I baked four pasties from yesterday's soup (there was only enough butter th
 
 Then it was time to check to see if I am happy with the fit at the waist for my [[New winter coat]] in progress. I was, so I packed my sewing and food for the day.
 
-Rizza and Sture came by around then. He's interested in house renovations, so we showd them the progress in the [[Create an attic bedroom]] project. Even though there are still a couple of spots where the insulation still needs covering, the temperature in the bedroom part of the attic was much warmer than the uninsulated part. 
+Rizza and Sture came by around then. He's interested in house renovations, so we showd them the progress in the [[Attic bedroom]] project. Even though there are still a couple of spots where the insulation still needs covering, the temperature in the bedroom part of the attic was much warmer than the uninsulated part. 
 
 However, now that it is close enougv to winter that it is freezing at night, we decided that it was time to unpack the [[Dekorationsbrasa]] that we bought [[2026-09-27 Reengardas hantverkträff|2026-09-27]]. It is just as cute as it looked in the photo.
 # into town for a lecture

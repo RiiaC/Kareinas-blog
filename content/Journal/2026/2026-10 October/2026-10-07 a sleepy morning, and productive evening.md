@@ -14,7 +14,7 @@ training:
   - Yoga
   - Walk
 projects:
-  - "[[Create an attic bedroom]]"
+  - "[[Attic bedroom]]"
   - "[[New winter coat]]"
 tags:
 Published: true
@@ -45,7 +45,7 @@ Just as I was finishing the dishes Keldor called. He was nearly home from work, 
 
 That sounded like a brilliant idea, so I promptly started cleaning up sawdust from the floor in the attic, to make the re-arranging easier, and the floor less slippery, as he put in the last couple of plywood boards down over sawdust in the small cold storage room, so there would be a floor to put stuff on. We covered that floor with old rugs that came with the house, and then emptied the cabinets and moved them. This gave us enough room to rotate by 90° the portable closet pole set up on which we store extra winter coats, old gambesons, and the like. This makes it much easier to get to the outlet on that wall. After Keldor helped with all of the heavy lifting and moving of stuff, he went downstairs to rest, and I filled the shelves and cabinets, and generally tidied up both cold storage areas. 
 
-Now we can easily get to everything, and it is much better! It had been very full and cluttered ever since we started the [[Create an attic bedroom]] project in January, as step one had been to move everything stored in the half of the attic over to the other half, and then more stuff got moved upstairs sometime thereafter, till it was feeling rather over crowed up there. In the process of cleaning today, I even made a pile of things that came with the house that we still hadn't gotten rid of, that we will get rid of sometime after we get back from Finland.
+Now we can easily get to everything, and it is much better! It had been very full and cluttered ever since we started the [[Attic bedroom]] project in January, as step one had been to move everything stored in the half of the attic over to the other half, and then more stuff got moved upstairs sometime thereafter, till it was feeling rather over crowed up there. In the process of cleaning today, I even made a pile of things that came with the house that we still hadn't gotten rid of, that we will get rid of sometime after we get back from Finland.
 
 After all that accomplishment in the attic, my encore was to fold and put away the clean laundry from the cellar, before turning on the computer to join Gilbert for yoga. This was the first zoom yoga session since the new conference microphone I ordered arrived, and he reports that the sound is much better. However, when sharing the sound from the yoga app, that still takes over so we are hard to hear. That, and zoom was having issues staying connected, and re-started several times. Since he wan't following the yoga app, but just doing his own training, we didn't bother re-sharing the sound, which meant that Keldor and Gilbert could speak with one another, but I often had problems hearing them, as the yoga was playing in my hearing aids, and if they happened to talk at the same time as the voice in my head, I couldn't hear them.
 
